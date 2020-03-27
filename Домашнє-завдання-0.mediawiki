@@ -24,9 +24,8 @@
 
 	блог:https://arxiv.org/abs/2003.04967
 
-
-	Автори: Shubhankar Mohapatra (Cheriton School of Computer Science University of Waterloo Waterloo, Canada), Nauman Ahmed
-(Cheriton School of Computer Science University of Waterloo Waterloo, Canada), Paulo Alencar (Cheriton School of Computer Science University of Waterloo Waterloo, Canada)
+	Автори: Shubhankar Mohapatra (Cheriton School of Computer Science University of Waterloo Waterloo, Canada), Nauman Ahmed (Cheriton School of Computer Science University of Waterloo Waterloo, Canada),
+Paulo Alencar (Cheriton School of Computer Science University of Waterloo Waterloo, Canada)
 
 	Зміст: Автори наголошують на тому, що криптовалюти набувають все більшої популярності і їх широко застосовують в таких сферах, як фінансові транзакції та проте бракує механізмів, що змогли б прогнозувати ціни в режимі реального часу, для того щоб впоратись з високою мінливістю валюти до прикладу. В даній статті описується KryptoOracle - механізм, що націлений на передбачення трендів криптовалют, базуючись на сентименті людей. KryptoOracle побудований в екосистемі Apache і використовує Apache Spark, де структури даних базуються на стійких розподілених базах даних.
 	Дані, що використовувались, в основному двох типів. Це дані з Twitter, які складаються з твітів, пов’язаних з криптовалютою і мінімальною вартістю криптовалюти. Вони використовували Twitter API для пошуку за хештегами; наприклад Біткоїн за #BTC and #Bitcoins. Також використовували Cryptocompare API.
