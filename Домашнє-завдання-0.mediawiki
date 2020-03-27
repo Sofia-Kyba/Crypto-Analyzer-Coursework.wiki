@@ -31,9 +31,9 @@
 
 == Матеріали по тематиці та їх аналіз ==
 
-=== 1.KryptoOracle: A Real-Time Cryptocurrency Price Prediction Platform Using Twitter Sentiments ===
+=== 1. KryptoOracle: A Real-Time Cryptocurrency Price Prediction Platform Using Twitter Sentiments ===
 
-	блог:https://arxiv.org/abs/2003.04967
+	блог: https://arxiv.org/abs/2003.04967
 
 	Автори: Shubhankar Mohapatra (Cheriton School of Computer Science University of Waterloo Waterloo, Canada), Nauman Ahmed (Cheriton School of Computer Science University of Waterloo Waterloo, Canada),
 Paulo Alencar (Cheriton School of Computer Science University of Waterloo Waterloo, Canada)
