@@ -1,7 +1,7 @@
-== * Тематика: ==
+==  Тематика: ==
 Аналіз та візуалізація даних по криптовалютах та їх тенденціях.
 
-* ==Відповіді на питання:==
+== Відповіді на питання: ==
 1. Оскільки основна мета - це правильна обробка потрібних даних і створення структур даних, то згадана тема цілком відповідає поставленому завданню та цілям циклу домашніх завдань. До того ж тематика дослідження, як на мене, цікава та актуальна.
 2. На разі я часто зустрічала лише письмові дослідження особливостей криптовалют, їх прогнозування та оцінювання перспективи їх використання. Проте я знайшла досить цікавий проект, який був описаний в одній із реферованих мною статей. Мова йде про механізм, який прогнозує вартість криптовалют на ближчий період та візуалізує результат.
 3. До напрямків Data Science та Data Analyses.
@@ -18,9 +18,10 @@
    3. візуалізація результату
 12. На даний момент розробка проетку розрахована на одного учасника, проте якщо в ході обговорення тем буде зацікавлення зі сторони інших, неважко буде організувати спільну роботу і розділити обов’язки.
 
-* == Матеріали по тематиці та їх аналіз==
+== Матеріали по тематиці та їх аналіз ==
 
-** === 1.KryptoOracle: A Real-Time Cryptocurrency Price Prediction Platform Using Twitter Sentiments===
+<pre>
+=== 1.KryptoOracle: A Real-Time Cryptocurrency Price Prediction Platform Using Twitter Sentiments ===
 
 	блог:https://arxiv.org/abs/2003.04967
 
@@ -32,11 +33,10 @@ Paulo Alencar (Cheriton School of Computer Science University of Waterloo Waterl
 	Цікаво, що автори здійснили декілька часових маніпуляцій. Наприклад вони фіксували попередню приблизну ціну криптовалюти в певних часових межах. Наступним етапом вони проходились по сотні таких часових періодах та враховували схему, за якою ціна змінювалась.
 	В результаті вони демонструють фактичну ціну біткоїна та зображую прогнозовану ціну від KryptoOracle.
 	Думаю, це дуже корисний та актуальний механізм та проте, звісно на вартість криптовалют впливає безліч факторів і неможливо врахувати всі за допомогою даних з Твіттеру наприклад.
+</pre>
 
-
-
-
-** === 2. Cryptocurrency Analysis with Python ===
+<pre>
+=== 2. Cryptocurrency Analysis with Python ===
 
 	блог: https://towardsdatascience.com/cryptocurrency-analysis-with-python-macd-452ceb251d7c?gi=b1a59237ee21
 
@@ -49,9 +49,10 @@ Paulo Alencar (Cheriton School of Computer Science University of Waterloo Waterl
 Додаткові статті, як продовження цієї теми:
 https://towardsdatascience.com/cryptocurrency-analysis-with-python-buy-and-hold-c3b0bc164ffa
 https://towardsdatascience.com/cryptocurrency-analysis-with-python-log-returns-f9c198a27884
+</pre>
 
-
-** ===3. Difference between Data Science, Data Analytics and Machine Learning.===
+<pre>
+=== 3. Difference between Data Science, Data Analytics and Machine Learning. ===
 
 	блог: https://www.technotification.com/2018/10/data-science-machine-learning-analytics.html
 
@@ -62,3 +63,4 @@ https://towardsdatascience.com/cryptocurrency-analysis-with-python-log-returns-f
 	Тут також порівнюються ці дві галузі та описуються відмінності.
 	І наостанок тут розповідається про Data Analytics, під якою розуміється створення описової статистики та візуалізація даних.
 	Стаття написана дуже доступно, чітко і зрозуміло і дає основні поняття та характеристики всіх трьох галузей. Що мені дуже сподобалось, це те, що тут також представлений список навиків, які необхідні для тієї чи іншої галузі. 
+</pre>
