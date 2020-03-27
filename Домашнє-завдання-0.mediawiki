@@ -35,10 +35,10 @@
 
 	блог: https://arxiv.org/abs/2003.04967
 
-	Автори: Shubhankar Mohapatra (Cheriton School of Computer Science University of Waterloo Waterloo, Canada), Nauman Ahmed (Cheriton School of Computer Science University of Waterloo Waterloo, Canada),
+	''' Автори: ''' Shubhankar Mohapatra (Cheriton School of Computer Science University of Waterloo Waterloo, Canada), Nauman Ahmed (Cheriton School of Computer Science University of Waterloo Waterloo, Canada),
 Paulo Alencar (Cheriton School of Computer Science University of Waterloo Waterloo, Canada)
 
-	Зміст: Автори наголошують на тому, що криптовалюти набувають все більшої
+	''' Зміст: ''' Автори наголошують на тому, що криптовалюти набувають все більшої
 популярності і їх широко застосовують в таких сферах, як фінансові транзакції та
 проте бракує механізмів, що змогли б прогнозувати ціни в режимі реального часу, для
 того щоб впоратись з високою мінливістю валюти до прикладу. В даній статті описується
